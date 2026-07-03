@@ -1,0 +1,12 @@
+h1{
+    color: white;
+    background-color: green;
+}
+#my_id{
+    color: white;
+    background-color: lightgreen;
+}
+.my_class{
+    color:blue;
+    background-color: white;
+}

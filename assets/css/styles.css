@@ -1,0 +1,12 @@
+body{
+    background-color: aqua;
+}
+h1{
+    text-align: center;
+    color: chocolate;
+    font-style: inherit;
+}
+image{
+    shape-margin: 0ch;
+    box-shadow: inset;
+}
